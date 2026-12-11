@@ -129,7 +129,12 @@ a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;max-w
 
 
 @media(max-width:680px){
+  html,body{overflow-x:hidden}
   .art-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:18px 12px}
   .art-card:nth-child(n){grid-column:auto;grid-row:auto}
-  .art-card img{aspect-ratio:3 / 4;flex:none}
+  .art-card{align-self:start;height:auto}
+  .art-card img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:1 / 1;flex:0 0 auto;object-fit:contain}
+  .hero h1,.section h2,.art-section h2,.contact-section h2,.section-note,.hero-description,.art-card figcaption{overflow-wrap:anywhere}
+  .project-art{height:auto;min-height:0;aspect-ratio:auto}
+  .project-art img{width:100%;height:auto;max-height:none;flex:0 0 auto;object-fit:contain}
 }
